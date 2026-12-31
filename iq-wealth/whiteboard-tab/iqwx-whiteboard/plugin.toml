@@ -1,0 +1,8 @@
+id = "iqwx-whiteboard"
+name = "Whiteboard"
+version = "0.4.0"
+entry = "init.js"
+contract = "1.18"
+capabilities = ["embeds"]
+services = ["Embeds","Layout","Servers","Sessions"]
+description = "Shows the Whiteboard beside the chat: diagrams IQ Wealth draws and changes with you, on a board on this PC."
